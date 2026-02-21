@@ -1,0 +1,104 @@
+.working-process {
+  padding: 90px 60px;
+  background: #f8f9fb;
+  text-align: center;
+}
+
+.working-process h2 {
+  font-size: 36px;
+  margin-bottom: 60px;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.step-card {
+  flex: 1;
+  text-align: center;
+}
+
+.circle {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  position: relative;
+}
+
+.circle::before,
+.circle::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+}
+
+.circle::before {
+  width: 130px;
+  height: 130px;
+}
+
+.circle::after {
+  width: 150px;
+  height: 150px;
+  opacity: 0.4;
+}
+
+.step {
+  font-weight: 600;
+  display: block;
+  margin-top: 15px;
+}
+
+.step-card p {
+  margin-top: 8px;
+  color: #555;
+  font-size: 15px;
+}
+
+/* COLORS */
+.step-card.dark .circle {
+  background: #2f3b52;
+  color: #2f3b52;
+}
+
+.step-card.orange .circle {
+  background: #f2a23a;
+  color: #f2a23a;
+}
+
+.step-card.teal .circle {
+  background: #1aa6a6;
+  color: #1aa6a6;
+}
+
+.step-card.blue .circle {
+  background: #1e90ff;
+  color: #1e90ff;
+}
+
+.icon {
+  color: #fff;
+}
+
+.process-actions {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .steps {
+    flex-direction: column;
+    gap: 50px;
+  }
+}

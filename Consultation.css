@@ -1,0 +1,38 @@
+.consultation {
+  background: linear-gradient(135deg, #0f2b5b, #123d7a);
+  padding: 80px 20px;
+  text-align: center;
+  color: white;
+}
+
+.consultation-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.consultation h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.consultation p {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+
+.consultation-btn {
+  background: linear-gradient(90deg, #2f80ed, #56ccf2);
+  border: none;
+  padding: 16px 40px;
+  font-size: 16px;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.consultation-btn:hover {
+  transform: scale(1.05);
+}
